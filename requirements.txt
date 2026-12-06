@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+matplotlib
+seaborn
+shap
+fairlearn
+jupyterlab
+notebook
